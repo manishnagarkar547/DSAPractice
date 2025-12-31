@@ -42,5 +42,14 @@ public class TrailingZeroInFactorial {
         return sum;
     }
 
+    static int trailingZero2(int num) {
+        int divisor = 5;
+        int count = 0;
+        while (num >= divisor) {
+            count = count + num/divisor;
+            divisor =divisor*5;
+        }
+        return count;
+    }
 
 }
